@@ -1,0 +1,35 @@
+{
+  "name": "clearframe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clearframe - remove the visible Gemini sparkle from videos entirely in your browser.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve@14.2.4 out -l 3000",
+    "preview": "npx serve@14.2.4 out -l 3000",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "audit:prod": "npm audit --omit=dev"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.2.8",
+    "lucide-react": "1.91.0",
+    "mediabunny": "1.66.7",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.19.3",
+    "@types/pngjs": "6.0.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "pngjs": "7.0.0",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
